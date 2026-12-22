@@ -1,4 +1,4 @@
-# START HERE
+# START HERE:
 
 You are building **LedgerLens** (see `specs/01-product-spec.md`) one small, specified slice at a time. Every slice is also a lesson: concept first, build second, measure third, explain last.
 
